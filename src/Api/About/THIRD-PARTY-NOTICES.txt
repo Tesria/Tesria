@@ -4403,9 +4403,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/core 3.35.0 (npm)
+@tiptap/core 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/core/v/3.35.0
+https://www.npmjs.com/package/@tiptap/core/v/3.35.1
 
 MIT License
 
@@ -4430,9 +4430,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-blockquote 3.35.0 (npm)
+@tiptap/extension-blockquote 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-blockquote/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-blockquote/v/3.35.1
 
 MIT License
 
@@ -4457,9 +4457,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-bold 3.35.0 (npm)
+@tiptap/extension-bold 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-bold/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-bold/v/3.35.1
 
 MIT License
 
@@ -4484,9 +4484,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-bubble-menu 3.35.0 (npm)
+@tiptap/extension-bubble-menu 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-bubble-menu/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-bubble-menu/v/3.35.1
 
 MIT License
 
@@ -4511,9 +4511,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-bullet-list 3.35.0 (npm)
+@tiptap/extension-bullet-list 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-bullet-list/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-bullet-list/v/3.35.1
 
 MIT License
 
@@ -4538,9 +4538,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-code 3.35.0 (npm)
+@tiptap/extension-code 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-code/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-code/v/3.35.1
 
 MIT License
 
@@ -4565,9 +4565,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-code-block 3.35.0 (npm)
+@tiptap/extension-code-block 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-code-block/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-code-block/v/3.35.1
 
 MIT License
 
@@ -4592,9 +4592,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-code-block-lowlight 3.35.0 (npm)
+@tiptap/extension-code-block-lowlight 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-code-block-lowlight/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-code-block-lowlight/v/3.35.1
 
 MIT License
 
@@ -4619,9 +4619,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-collaboration 3.35.0 (npm)
+@tiptap/extension-collaboration 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-collaboration/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-collaboration/v/3.35.1
 
 MIT License
 
@@ -4646,9 +4646,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-collaboration-caret 3.35.0 (npm)
+@tiptap/extension-collaboration-caret 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-collaboration-caret/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-collaboration-caret/v/3.35.1
 
 MIT License
 
@@ -4673,9 +4673,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-document 3.35.0 (npm)
+@tiptap/extension-document 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-document/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-document/v/3.35.1
 
 MIT License
 
@@ -4700,9 +4700,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-dropcursor 3.35.0 (npm)
+@tiptap/extension-dropcursor 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-dropcursor/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-dropcursor/v/3.35.1
 
 MIT License
 
@@ -4727,9 +4727,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-floating-menu 3.35.0 (npm)
+@tiptap/extension-floating-menu 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-floating-menu/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-floating-menu/v/3.35.1
 
 MIT License
 
@@ -4754,9 +4754,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-gapcursor 3.35.0 (npm)
+@tiptap/extension-gapcursor 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-gapcursor/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-gapcursor/v/3.35.1
 
 MIT License
 
@@ -4781,9 +4781,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-hard-break 3.35.0 (npm)
+@tiptap/extension-hard-break 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-hard-break/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-hard-break/v/3.35.1
 
 MIT License
 
@@ -4808,9 +4808,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-heading 3.35.0 (npm)
+@tiptap/extension-heading 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-heading/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-heading/v/3.35.1
 
 MIT License
 
@@ -4835,9 +4835,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-highlight 3.35.0 (npm)
+@tiptap/extension-highlight 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-highlight/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-highlight/v/3.35.1
 
 MIT License
 
@@ -4862,9 +4862,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-horizontal-rule 3.35.0 (npm)
+@tiptap/extension-horizontal-rule 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-horizontal-rule/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-horizontal-rule/v/3.35.1
 
 MIT License
 
@@ -4889,9 +4889,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-image 3.35.0 (npm)
+@tiptap/extension-image 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-image/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-image/v/3.35.1
 
 MIT License
 
@@ -4916,9 +4916,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-italic 3.35.0 (npm)
+@tiptap/extension-italic 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-italic/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-italic/v/3.35.1
 
 MIT License
 
@@ -4943,9 +4943,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-link 3.35.0 (npm)
+@tiptap/extension-link 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-link/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-link/v/3.35.1
 
 MIT License
 
@@ -4970,9 +4970,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-list 3.35.0 (npm)
+@tiptap/extension-list 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-list/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-list/v/3.35.1
 
 MIT License
 
@@ -4997,9 +4997,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-list-item 3.35.0 (npm)
+@tiptap/extension-list-item 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-list-item/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-list-item/v/3.35.1
 
 MIT License
 
@@ -5024,9 +5024,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-list-keymap 3.35.0 (npm)
+@tiptap/extension-list-keymap 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-list-keymap/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-list-keymap/v/3.35.1
 
 MIT License
 
@@ -5051,9 +5051,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-ordered-list 3.35.0 (npm)
+@tiptap/extension-ordered-list 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-ordered-list/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-ordered-list/v/3.35.1
 
 MIT License
 
@@ -5078,9 +5078,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-paragraph 3.35.0 (npm)
+@tiptap/extension-paragraph 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-paragraph/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-paragraph/v/3.35.1
 
 MIT License
 
@@ -5105,9 +5105,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-strike 3.35.0 (npm)
+@tiptap/extension-strike 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-strike/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-strike/v/3.35.1
 
 MIT License
 
@@ -5132,9 +5132,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-subscript 3.35.0 (npm)
+@tiptap/extension-subscript 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-subscript/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-subscript/v/3.35.1
 
 MIT License
 
@@ -5159,9 +5159,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-superscript 3.35.0 (npm)
+@tiptap/extension-superscript 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-superscript/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-superscript/v/3.35.1
 
 MIT License
 
@@ -5186,9 +5186,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-table 3.35.0 (npm)
+@tiptap/extension-table 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-table/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-table/v/3.35.1
 
 MIT License
 
@@ -5213,9 +5213,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-task-item 3.35.0 (npm)
+@tiptap/extension-task-item 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-task-item/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-task-item/v/3.35.1
 
 MIT License
 
@@ -5240,9 +5240,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-task-list 3.35.0 (npm)
+@tiptap/extension-task-list 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-task-list/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-task-list/v/3.35.1
 
 MIT License
 
@@ -5267,9 +5267,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-text 3.35.0 (npm)
+@tiptap/extension-text 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-text/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-text/v/3.35.1
 
 MIT License
 
@@ -5294,9 +5294,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-text-align 3.35.0 (npm)
+@tiptap/extension-text-align 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-text-align/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-text-align/v/3.35.1
 
 MIT License
 
@@ -5321,9 +5321,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-underline 3.35.0 (npm)
+@tiptap/extension-underline 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-underline/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extension-underline/v/3.35.1
 
 MIT License
 
@@ -5348,9 +5348,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extensions 3.35.0 (npm)
+@tiptap/extensions 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extensions/v/3.35.0
+https://www.npmjs.com/package/@tiptap/extensions/v/3.35.1
 
 MIT License
 
@@ -5375,9 +5375,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/pm 3.35.0 (npm)
+@tiptap/pm 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/pm/v/3.35.0
+https://www.npmjs.com/package/@tiptap/pm/v/3.35.1
 
 MIT License
 
@@ -5402,9 +5402,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/react 3.35.0 (npm)
+@tiptap/react 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/react/v/3.35.0
+https://www.npmjs.com/package/@tiptap/react/v/3.35.1
 
 MIT License
 
@@ -5429,9 +5429,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/starter-kit 3.35.0 (npm)
+@tiptap/starter-kit 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/starter-kit/v/3.35.0
+https://www.npmjs.com/package/@tiptap/starter-kit/v/3.35.1
 
 MIT License
 
@@ -5456,9 +5456,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/suggestion 3.35.0 (npm)
+@tiptap/suggestion 3.35.1 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/suggestion/v/3.35.0
+https://www.npmjs.com/package/@tiptap/suggestion/v/3.35.1
 
 MIT License
 
@@ -6429,9 +6429,9 @@ MIT License
     SOFTWARE
 
 ------------------------------------------------------------------------------
-@types/node 26.6.6 (npm)
+@types/node 26.6.11 (npm)
 License: MIT
-https://www.npmjs.com/package/@types/node/v/26.6.6
+https://www.npmjs.com/package/@types/node/v/26.6.11
 
 MIT License
 
@@ -6483,9 +6483,9 @@ MIT License
     SOFTWARE
 
 ------------------------------------------------------------------------------
-@types/react 19.3.0 (npm)
+@types/react 19.3.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@types/react/v/19.3.0
+https://www.npmjs.com/package/@types/react/v/19.3.3
 
 MIT License
 
@@ -9274,9 +9274,9 @@ Redistribution and use in source and binary forms, with or without modification,
 This software is provided by the copyright holders and contributors “as is” and any express or implied warranties, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose are disclaimed. In no event shall the copyright owner or contributors be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) however caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise) arising in any way out of the use of this software, even if advised of the possibility of such damage.
 
 ------------------------------------------------------------------------------
-mermaid 12.3.0 (npm)
+mermaid 12.4.0 (npm)
 License: MIT
-https://www.npmjs.com/package/mermaid/v/12.3.0
+https://www.npmjs.com/package/mermaid/v/12.4.0
 
 The MIT License (MIT)
 
@@ -9299,6 +9299,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Its THIRD_PARTY_NOTICES: notice 12 at the end of this file.
 
 ------------------------------------------------------------------------------
 p-limit 2.3.0 (npm)
@@ -9864,9 +9866,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-react-router 7.18.6 (npm)
+react-router 7.18.7 (npm)
 License: MIT
-https://www.npmjs.com/package/react-router/v/7.18.6
+https://www.npmjs.com/package/react-router/v/7.18.7
 
 MIT License
 
@@ -9893,9 +9895,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-react-router-dom 7.18.6 (npm)
+react-router-dom 7.18.7 (npm)
 License: MIT
-https://www.npmjs.com/package/react-router-dom/v/7.18.6
+https://www.npmjs.com/package/react-router-dom/v/7.18.7
 
 MIT License
 
@@ -21480,6 +21482,56 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
 LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+==============================================================================
+Notice 12
+
+Third-party notices for mermaid
+===============================
+
+Pele
+----
+
+The `layered` layout engine in src/rendering-util/layout-algorithms/layered/ and its edge path
+builder in src/rendering-util/rendering-elements/ are ported from mermaid-v13
+(packages/core/src/layout/ and packages/diagram-flowchart/src/render/edges.ts), which ported them
+from, or based them on, Pele (https://github.com/obsidianmd/pele). Each file's header says where
+it came from. Pele is used under the MIT License:
+
+  src/rendering-util/layout-algorithms/layered/compound.ts
+  src/rendering-util/layout-algorithms/layered/index.ts
+  src/rendering-util/layout-algorithms/layered/layered.ts
+  src/rendering-util/layout-algorithms/layered/types.ts
+  src/rendering-util/rendering-elements/routeGeometry.ts
+  src/rendering-util/rendering-elements/routePath.ts
+
+and, in the source repository only, the test files in layered/ (*.spec.ts, layered.fixtures.ts
+and validate.test-support.ts).
+
+The @mermaid-js/tiny package and the bundled builds include this code too; this notice ships
+with both packages.
+
+MIT License
+
+Copyright (c) 2026 kepano
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ==============================================================================
 Apache License, Version 2.0
