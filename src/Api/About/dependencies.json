@@ -795,11 +795,11 @@
     {
       "ecosystem": "NuGet",
       "name": "Scalar.AspNetCore",
-      "version": "3.0.1",
+      "version": "3.4.1",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Scalar.AspNetCore/3.0.1"
+      "url": "https://www.nuget.org/packages/Scalar.AspNetCore/3.4.1"
     },
     {
       "ecosystem": "Data",
@@ -823,38 +823,38 @@
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp",
-      "version": "4.157.0",
+      "version": "4.158.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/SkiaSharp/4.157.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp/4.158.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.Linux.NoDependencies",
-      "version": "4.157.0",
+      "version": "4.158.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux.NoDependencies/4.157.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux.NoDependencies/4.158.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.macOS",
-      "version": "4.157.0",
+      "version": "4.158.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.macOS/4.157.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.macOS/4.158.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.Win32",
-      "version": "4.157.0",
+      "version": "4.158.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.157.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.158.0"
     },
     {
       "ecosystem": "NuGet",
