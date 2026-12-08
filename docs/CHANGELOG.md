@@ -5,6 +5,21 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+- **Dependabot's early-December updates, and DOMPurify 3.5.1.**
+  Scalar.AspNetCore 3.4.1 (its bundled reader 1.86.1; Scalar no longer
+  loads web fonts at all, so `DisableDefaultFonts` now changes nothing but
+  still compiles cleanly), SkiaSharp 4.158.0, TipTap 3.35.1, mermaid
+  12.4.0, React Router 7.18.7, Vite 8.4.0, Vitest 5.1.2 and oxlint 1.95.0.
+  DOMPurify, which arrives only through mermaid, goes from 3.4.17 to 3.5.1
+  for GHSA-hrxw-jjj6-2g2j and GHSA-qm7q-q8h9-jg8q, which had the audit gate
+  failing. Neither reaches Tesria: both concern `SAFE_FOR_TEMPLATES`, which
+  neither Tesria nor mermaid turns on, and mermaid runs in `strict` mode.
+  Checked live on a scratch instance: `/api/docs` renders under the CSP
+  with no request leaving the origin, a flowchart and a sequence diagram
+  render, and editing and saving a page works. oxlint 1.95 reports 87
+  warnings where 1.94 reported 67, all React advice about existing code
+  (reading refs during render, setState in effects); lint still passes.
+
 - **Dependabot's late-November updates, two of them major.** MailKit 5.0:
   sending a message is now an extension method in the `MailKit` namespace,
   the one change it needed. It depends on `MimeKit.Core` rather than the
