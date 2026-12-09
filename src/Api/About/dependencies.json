@@ -2668,11 +2668,11 @@
     {
       "ecosystem": "npm",
       "name": "mermaid",
-      "version": "12.4.0",
+      "version": "12.4.1",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/mermaid/v/12.4.0"
+      "url": "https://www.npmjs.com/package/mermaid/v/12.4.1"
     },
     {
       "ecosystem": "npm",
