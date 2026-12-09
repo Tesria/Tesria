@@ -372,11 +372,11 @@
     {
       "ecosystem": "NuGet",
       "name": "ExCSS",
-      "version": "4.3.1",
+      "version": "4.3.2",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ExCSS/4.3.1"
+      "url": "https://www.nuget.org/packages/ExCSS/4.3.2"
     },
     {
       "ecosystem": "NuGet",
@@ -471,29 +471,29 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.OpenIdConnect/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.OpenIdConnect/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.DataProtection.EntityFrameworkCore",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.DataProtection.EntityFrameworkCore/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.DataProtection.EntityFrameworkCore/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.OpenApi",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.OpenApi/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.OpenApi/10.0.16"
     },
     {
       "ecosystem": "NuGet",
@@ -570,47 +570,47 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore.Abstractions",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Abstractions/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Abstractions/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore.Analyzers",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Analyzers/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Analyzers/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore.Design",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Design/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Design/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore.Relational",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Relational/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Relational/10.0.16"
     },
     {
       "ecosystem": "NuGet",
@@ -624,20 +624,20 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.DependencyModel",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.DependencyModel/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.DependencyModel/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.16"
     },
     {
       "ecosystem": "NuGet",
@@ -723,29 +723,29 @@
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol/2.4.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol/2.4.1"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.AspNetCore",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.4.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.4.1"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.Core",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol.Core/2.4.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol.Core/2.4.1"
     },
     {
       "ecosystem": "NuGet",
@@ -795,11 +795,11 @@
     {
       "ecosystem": "NuGet",
       "name": "Scalar.AspNetCore",
-      "version": "3.4.1",
+      "version": "3.4.4",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Scalar.AspNetCore/3.4.1"
+      "url": "https://www.nuget.org/packages/Scalar.AspNetCore/3.4.4"
     },
     {
       "ecosystem": "Data",
@@ -814,92 +814,92 @@
     {
       "ecosystem": "NuGet",
       "name": "ShimSkiaSharp",
-      "version": "5.2.4",
+      "version": "5.2.5",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ShimSkiaSharp/5.2.4"
+      "url": "https://www.nuget.org/packages/ShimSkiaSharp/5.2.5"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp",
-      "version": "4.158.0",
+      "version": "4.159.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/SkiaSharp/4.158.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp/4.159.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.Linux.NoDependencies",
-      "version": "4.158.0",
+      "version": "4.159.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux.NoDependencies/4.158.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux.NoDependencies/4.159.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.macOS",
-      "version": "4.158.0",
+      "version": "4.159.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.macOS/4.158.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.macOS/4.159.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.Win32",
-      "version": "4.158.0",
+      "version": "4.159.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.158.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.159.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Animation",
-      "version": "5.2.4",
+      "version": "5.2.5",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Animation/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Animation/5.2.5"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Custom",
-      "version": "5.2.4",
+      "version": "5.2.5",
       "license": "MS-PL",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Custom/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Custom/5.2.5"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Model",
-      "version": "5.2.4",
+      "version": "5.2.5",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Model/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Model/5.2.5"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.SceneGraph",
-      "version": "5.2.4",
+      "version": "5.2.5",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.SceneGraph/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.SceneGraph/5.2.5"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Skia",
-      "version": "5.2.4",
+      "version": "5.2.5",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Svg.Skia/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Skia/5.2.5"
     },
     {
       "ecosystem": "NuGet",
