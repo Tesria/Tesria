@@ -372,11 +372,11 @@
     {
       "ecosystem": "NuGet",
       "name": "ExCSS",
-      "version": "4.3.1",
+      "version": "4.3.2",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ExCSS/4.3.1"
+      "url": "https://www.nuget.org/packages/ExCSS/4.3.2"
     },
     {
       "ecosystem": "NuGet",
@@ -814,11 +814,11 @@
     {
       "ecosystem": "NuGet",
       "name": "ShimSkiaSharp",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ShimSkiaSharp/5.2.4"
+      "url": "https://www.nuget.org/packages/ShimSkiaSharp/6.0.0"
     },
     {
       "ecosystem": "NuGet",
@@ -859,47 +859,47 @@
     {
       "ecosystem": "NuGet",
       "name": "Svg.Animation",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Animation/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Animation/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Custom",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MS-PL",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Custom/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Custom/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Model",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Model/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Model/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.SceneGraph",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.SceneGraph/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.SceneGraph/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Skia",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Svg.Skia/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Skia/6.0.0"
     },
     {
       "ecosystem": "NuGet",

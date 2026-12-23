@@ -1051,9 +1051,9 @@ Its NOTICE: notice 1 at the end of this file.
 Its ThirdPartyNotices.txt: notice 2 at the end of this file.
 
 ------------------------------------------------------------------------------
-ExCSS 4.3.1 (NuGet)
+ExCSS 4.3.2 (NuGet)
 License: MIT
-https://www.nuget.org/packages/ExCSS/4.3.1
+https://www.nuget.org/packages/ExCSS/4.3.2
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2356,9 +2356,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-ShimSkiaSharp 5.2.4 (NuGet)
+ShimSkiaSharp 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/ShimSkiaSharp/5.2.4
+https://www.nuget.org/packages/ShimSkiaSharp/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2491,9 +2491,9 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 Its THIRD-PARTY-NOTICES.txt: notice 8 at the end of this file.
 
 ------------------------------------------------------------------------------
-Svg.Animation 5.2.4 (NuGet)
+Svg.Animation 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Svg.Animation/5.2.4
+https://www.nuget.org/packages/Svg.Animation/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2520,9 +2520,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Svg.Custom 5.2.4 (NuGet)
+Svg.Custom 6.0.0 (NuGet)
 License: MS-PL
-https://www.nuget.org/packages/Svg.Custom/5.2.4
+https://www.nuget.org/packages/Svg.Custom/6.0.0
 
 This package ships no license file; this is the standard MS-PL license, with the copyright notice from the package's metadata.
 
@@ -2561,9 +2561,9 @@ A "contributor" is any person that distributes its contribution under this licen
 (E) The software is licensed "as-is." You bear the risk of using it. The contributors give no express warranties, guarantees or conditions. You may have additional consumer rights under your local laws which this license cannot change. To the extent permitted under your local laws, the contributors exclude the implied warranties of merchantability, fitness for a particular purpose and non-infringement.
 
 ------------------------------------------------------------------------------
-Svg.Model 5.2.4 (NuGet)
+Svg.Model 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Svg.Model/5.2.4
+https://www.nuget.org/packages/Svg.Model/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2590,9 +2590,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Svg.SceneGraph 5.2.4 (NuGet)
+Svg.SceneGraph 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Svg.SceneGraph/5.2.4
+https://www.nuget.org/packages/Svg.SceneGraph/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2619,9 +2619,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Svg.Skia 5.2.4 (NuGet)
+Svg.Skia 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Svg.Skia/5.2.4
+https://www.nuget.org/packages/Svg.Skia/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
