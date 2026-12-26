@@ -20,6 +20,13 @@ on main since 0.8.7 waits for 0.9.
 - **Diagrams:** DOMPurify 3.5.1 (GHSA-hrxw-jjj6-2g2j, GHSA-qm7q-q8h9-jg8q)
   and es-toolkit 1.54.0 (GHSA-mc5p-3gj7-h877). Mermaid brings in both, and
   Tesria uses neither of the affected features.
+- **Backups: pgBackRest 2.60.2**, since the package repository dropped 2.59.3
+  and the exact pin no longer resolves. 2.60 stops a restore at the first
+  damaged page, and stops removing old backups while the oldest one it would
+  keep has one. Neither suits an unattended nightly job, so the database
+  image sets `checksum-page-error=n`: both carry on as before, now with a
+  warning. A repository written by 0.8.9 was read, extended, trimmed and
+  restored with the new version, with and without a damaged page.
 - **Libraries:** .NET packages 10.0.16, Markdig 1.8.0, ModelContextProtocol
   2.4.1, Scalar.AspNetCore 3.6.0, SkiaSharp 4.159.0, Svg.Skia 6.0.0, TipTap
   3.35.3, Hocuspocus 4.11.0, mermaid 12.4.0, React Router 7.18.8 and Vite
