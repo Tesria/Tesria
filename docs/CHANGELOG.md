@@ -5,6 +5,26 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [0.8.10] - 2026-12-25
+
+A security and library update: 0.8.9 on a fixed .NET, with its libraries
+brought up to date, and nothing else changed. It adds no migration. The work
+on main since 0.8.7 waits for 0.9.
+
+- **Security: .NET 10.0.16.** CVE-2026-128145 is a denial of service in .NET
+  itself: a crafted JSON request could make the server use excessive CPU,
+  with no sign-in needed. Tesria's images up to 0.8.9 carry an affected
+  version. `Microsoft.Bcl.Cryptography`, which the single sign-on library
+  brings in, has the same flaw and is updated to 10.0.16.
+- **Email: MailKit 5.2.0**, with security fixes of its own.
+- **Diagrams:** DOMPurify 3.5.1 (GHSA-hrxw-jjj6-2g2j, GHSA-qm7q-q8h9-jg8q)
+  and es-toolkit 1.54.0 (GHSA-mc5p-3gj7-h877). Mermaid brings in both, and
+  Tesria uses neither of the affected features.
+- **Libraries:** .NET packages 10.0.16, Markdig 1.8.0, ModelContextProtocol
+  2.4.1, Scalar.AspNetCore 3.6.0, SkiaSharp 4.159.0, Svg.Skia 6.0.0, TipTap
+  3.35.3, Hocuspocus 4.11.0, mermaid 12.4.0, React Router 7.18.8 and Vite
+  8.4.4.
+
 ## [0.8.9] - 2026-11-27
 
 A library update: 0.8.8 with its libraries brought up to date, and nothing

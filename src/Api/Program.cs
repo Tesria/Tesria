@@ -241,7 +241,14 @@ builder.Services.AddMcpServer(o =>
             "Write tools need a token with write access.";
     })
     .WithHttpTransport(o => o.Stateless = true)
-    .WithTools<Tesria.Api.Features.Mcp.TesriaTools>()
+    // A field with no value is left out, not sent as null: a search hit with
+    // no score is unranked, not zero. The SDK's own default since 2.4.1 is to
+    // write the null.
+    .WithTools<Tesria.Api.Features.Mcp.TesriaTools>(
+        new System.Text.Json.JsonSerializerOptions(ModelContextProtocol.McpJsonUtilities.DefaultOptions)
+        {
+            DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull,
+        })
     // Every tool call counted and logged for the admin API tokens tab.
     .WithRequestFilters(f => f.AddCallToolFilter(Tesria.Api.Features.Mcp.McpActivity.Filter));
 builder.Services.AddScoped<Tesria.Api.Features.Blocks.IDynamicBlockKind, Tesria.Api.Features.Blocks.Kinds.ChildrenBlock>();

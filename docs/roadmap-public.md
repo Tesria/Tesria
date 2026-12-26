@@ -3,6 +3,9 @@
 
 ## Shipped
 
+### 0.8.10 (December 25, 2026)
+- A security update: a newer .NET, which fixes a way to overload the server with crafted requests, and every library brought up to date
+
 ### 0.8.9 (November 27, 2026)
 - Every library brought up to date, including the one Tesria sends email with
 
@@ -20,12 +23,6 @@
 - Export as PDF shows that it is being prepared, and colored text on a highlight is readable in every theme
 - Fixed: an older Tesria no longer starts on a database a newer one has updated, and live editing survives a database restart
 - Fixed: requiring two-factor for administrators can no longer lock out whoever turns it on
-
-### 0.8.5 (September 30, 2026)
-- Fixed: every medium-severity issue from the final pre-launch test, across live editing, the API, backups, installs and webhooks
-- Fixed: an AI assistant's change right after someone closes a page is no longer shown as a change to review
-- Fixed: in Safari, typing /table and pressing Enter inserts a table, whatever the pointer rests on
-- Fixed: colored text on a highlight is readable in the dark theme
 
 ## Next
 - Default groups for every space, and guided setup for new spaces and new people
