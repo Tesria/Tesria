@@ -5,6 +5,29 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+- **Dependabot's late-December updates, Svg.Skia 6, and two security fixes.**
+  CVE-2026-128145 is a denial of service in .NET itself: crafted JSON makes
+  runtime 10.0.15 and older use excessive CPU, with no sign-in needed. The
+  app image picks up 10.0.16 from its base image when it is rebuilt;
+  `Microsoft.Bcl.Cryptography`, which the OIDC package brings in at 10.0.2,
+  has the same flaw and is now pinned to 10.0.16. `es-toolkit` goes to 1.54.0
+  for GHSA-mc5p-3gj7-h877; it arrives only through mermaid, which does not
+  use the function the advisory is about.
+  - MailKit 5.2.0 (its own security fixes, and a successful `EHLO` is now
+    required after STARTTLS; sending over STARTTLS was checked against a test
+    mail server), the .NET packages 10.0.16, Markdig 1.8.0, Scalar.AspNetCore
+    3.6.0, SkiaSharp 4.159.0, Svg.Skia 6.0.0 (it only draws SVG favicons, and
+    13 test images came out identical to 5.2.5 at every size), TipTap 3.35.3,
+    React Router 7.18.8, Vite 8.4.4 and oxlint 1.98.0.
+  - Hocuspocus 4.11.0 on both sides. Dependabot offered the server 4.10 and
+    the web client 4.11; they stay on the same version.
+  - ModelContextProtocol 2.4.1, not the 2.5.0 offered: 2.5.0 brings .NET 11
+    versions of ten framework libraries into an app that stays on .NET 10.
+    Upstream no longer services 2.4.x, so this needs another look.
+  - Since 2.4.1 that library writes empty fields in tool results as `null`.
+    Tesria leaves them out, as before: a search hit without a score is
+    unranked, not zero. One serializer option on the tools keeps that.
+
 - **Dependabot's early-December updates, and DOMPurify 3.5.1.**
   Scalar.AspNetCore 3.4.1 (its bundled reader 1.86.1; Scalar no longer
   loads web fonts at all, so `DisableDefaultFonts` now changes nothing but

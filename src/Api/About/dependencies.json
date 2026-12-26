@@ -4,29 +4,29 @@
     {
       "ecosystem": "npm",
       "name": "@hocuspocus/common",
-      "version": "4.10.0",
+      "version": "4.11.0",
       "license": "MIT",
       "component": "Collaboration service",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@hocuspocus/common/v/4.10.0"
+      "url": "https://www.npmjs.com/package/@hocuspocus/common/v/4.11.0"
     },
     {
       "ecosystem": "npm",
       "name": "@hocuspocus/extension-database",
-      "version": "4.10.0",
+      "version": "4.11.0",
       "license": "MIT",
       "component": "Collaboration service",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@hocuspocus/extension-database/v/4.10.0"
+      "url": "https://www.npmjs.com/package/@hocuspocus/extension-database/v/4.11.0"
     },
     {
       "ecosystem": "npm",
       "name": "@hocuspocus/server",
-      "version": "4.10.0",
+      "version": "4.11.0",
       "license": "MIT",
       "component": "Collaboration service",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@hocuspocus/server/v/4.10.0"
+      "url": "https://www.npmjs.com/package/@hocuspocus/server/v/4.11.0"
     },
     {
       "ecosystem": "npm",
@@ -238,11 +238,11 @@
     {
       "ecosystem": "npm",
       "name": "tslib",
-      "version": "2.8.1",
+      "version": "2.9.1",
       "license": "0BSD",
       "component": "Collaboration service",
       "direct": false,
-      "url": "https://www.npmjs.com/package/tslib/v/2.8.1"
+      "url": "https://www.npmjs.com/package/tslib/v/2.9.1"
     },
     {
       "ecosystem": "npm",
@@ -498,11 +498,11 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Bcl.Cryptography",
-      "version": "10.0.2",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/10.0.2"
+      "direct": true,
+      "url": "https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/10.0.16"
     },
     {
       "ecosystem": "NuGet",
@@ -615,38 +615,11 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.AI.Abstractions",
-      "version": "11.1.0",
+      "version": "10.11.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.AI.Abstractions/11.1.0"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.Caching.Abstractions",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Caching.Abstractions/11.0.1"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.Configuration.Abstractions",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Abstractions/11.0.1"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/11.0.1"
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.AI.Abstractions/10.11.0"
     },
     {
       "ecosystem": "NuGet",
@@ -659,66 +632,12 @@
     },
     {
       "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.Diagnostics.Abstractions",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.Abstractions/11.0.1"
-    },
-    {
-      "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore",
       "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
       "url": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.16"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.FileProviders.Abstractions",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Abstractions/11.0.1"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.Hosting.Abstractions",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Hosting.Abstractions/11.0.1"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.Logging.Abstractions",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/11.0.1"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.Options",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Options/11.0.1"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.Extensions.Primitives",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Primitives/11.0.1"
     },
     {
       "ecosystem": "NuGet",
@@ -804,29 +723,29 @@
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol",
-      "version": "2.5.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol/2.5.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol/2.4.1"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.AspNetCore",
-      "version": "2.5.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.5.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.4.1"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.Core",
-      "version": "2.5.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol.Core/2.5.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol.Core/2.4.1"
     },
     {
       "ecosystem": "NuGet",
@@ -895,11 +814,11 @@
     {
       "ecosystem": "NuGet",
       "name": "ShimSkiaSharp",
-      "version": "5.2.5",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ShimSkiaSharp/5.2.5"
+      "url": "https://www.nuget.org/packages/ShimSkiaSharp/6.0.0"
     },
     {
       "ecosystem": "NuGet",
@@ -940,47 +859,47 @@
     {
       "ecosystem": "NuGet",
       "name": "Svg.Animation",
-      "version": "5.2.5",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Animation/5.2.5"
+      "url": "https://www.nuget.org/packages/Svg.Animation/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Custom",
-      "version": "5.2.5",
+      "version": "6.0.0",
       "license": "MS-PL",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Custom/5.2.5"
+      "url": "https://www.nuget.org/packages/Svg.Custom/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Model",
-      "version": "5.2.5",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Model/5.2.5"
+      "url": "https://www.nuget.org/packages/Svg.Model/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.SceneGraph",
-      "version": "5.2.5",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.SceneGraph/5.2.5"
+      "url": "https://www.nuget.org/packages/Svg.SceneGraph/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Skia",
-      "version": "5.2.5",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Svg.Skia/5.2.5"
+      "url": "https://www.nuget.org/packages/Svg.Skia/6.0.0"
     },
     {
       "ecosystem": "NuGet",
@@ -1044,15 +963,6 @@
       "component": "Server",
       "direct": false,
       "url": "https://www.nuget.org/packages/System.Composition.TypedParts/9.0.0"
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "System.Diagnostics.DiagnosticSource",
-      "version": "11.0.1",
-      "license": "MIT",
-      "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/System.Diagnostics.DiagnosticSource/11.0.1"
     },
     {
       "ecosystem": "NuGet",
@@ -2551,11 +2461,11 @@
     {
       "ecosystem": "npm",
       "name": "es-toolkit",
-      "version": "1.52.0",
+      "version": "1.54.0",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/es-toolkit/v/1.52.0"
+      "url": "https://www.npmjs.com/package/es-toolkit/v/1.54.0"
     },
     {
       "ecosystem": "npm",
