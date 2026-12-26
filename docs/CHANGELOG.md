@@ -5,6 +5,12 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+- **pgBackRest 2.60.2**, as in 0.8.10: the package repository dropped 2.59.3,
+  so the database image no longer built. The image sets
+  `checksum-page-error=n`, because 2.60 otherwise stops a restore, and the
+  nightly removal of old backups, at a damaged page. Whether a restore should
+  stop there is worth deciding for 0.9.
+
 - **Dependabot's late-December updates, Svg.Skia 6, and two security fixes.**
   CVE-2026-128145 is a denial of service in .NET itself: crafted JSON makes
   runtime 10.0.15 and older use excessive CPU, with no sign-in needed. The
@@ -306,6 +312,33 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
   its own no longer counts as unpublished changes; the Comments panel shows
   the passage each inline comment is about, a person's included; deleted
   comments' highlights are hidden. Reviewed by Fable 5.1 before building.
+## [0.8.10] - 2026-12-25
+
+A security and library update: 0.8.9 on a fixed .NET, with its libraries
+brought up to date, and nothing else changed. It adds no migration. The work
+on main since 0.8.7 waits for 0.9.
+
+- **Security: .NET 10.0.16.** CVE-2026-128145 is a denial of service in .NET
+  itself: a crafted JSON request could make the server use excessive CPU,
+  with no sign-in needed. Tesria's images up to 0.8.9 carry an affected
+  version. `Microsoft.Bcl.Cryptography`, which the single sign-on library
+  brings in, has the same flaw and is updated to 10.0.16.
+- **Email: MailKit 5.2.0**, with security fixes of its own.
+- **Diagrams:** DOMPurify 3.5.1 (GHSA-hrxw-jjj6-2g2j, GHSA-qm7q-q8h9-jg8q)
+  and es-toolkit 1.54.0 (GHSA-mc5p-3gj7-h877). Mermaid brings in both, and
+  Tesria uses neither of the affected features.
+- **Backups: pgBackRest 2.60.2**, since the package repository dropped 2.59.3
+  and the exact pin no longer resolves. 2.60 stops a restore at the first
+  damaged page, and stops removing old backups while the oldest one it would
+  keep has one. Neither suits an unattended nightly job, so the database
+  image sets `checksum-page-error=n`: both carry on as before, now with a
+  warning. A repository written by 0.8.9 was read, extended, trimmed and
+  restored with the new version, with and without a damaged page.
+- **Libraries:** .NET packages 10.0.16, Markdig 1.8.0, ModelContextProtocol
+  2.4.1, Scalar.AspNetCore 3.6.0, SkiaSharp 4.159.0, Svg.Skia 6.0.0, TipTap
+  3.35.3, Hocuspocus 4.11.0, mermaid 12.4.0, React Router 7.18.8 and Vite
+  8.4.4.
+
 ## [0.8.9] - 2026-11-27
 
 A library update: 0.8.8 with its libraries brought up to date, and nothing
