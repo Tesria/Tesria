@@ -64,7 +64,7 @@
     <PackageReference Include="Scalar.AspNetCore" Version="3.6.0" />
     <PackageReference Include="SkiaSharp" Version="4.159.0" />
     <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.159.0" />
-    <PackageReference Include="Svg.Skia" Version="5.2.5" />
+    <PackageReference Include="Svg.Skia" Version="6.0.0" />
   </ItemGroup>
 
   <!-- The dependency manifest and third-party notices (Administration, About),
