@@ -4,29 +4,29 @@
     {
       "ecosystem": "npm",
       "name": "@hocuspocus/common",
-      "version": "4.9.0",
+      "version": "4.11.0",
       "license": "MIT",
       "component": "Collaboration service",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@hocuspocus/common/v/4.9.0"
+      "url": "https://www.npmjs.com/package/@hocuspocus/common/v/4.11.0"
     },
     {
       "ecosystem": "npm",
       "name": "@hocuspocus/extension-database",
-      "version": "4.9.0",
+      "version": "4.11.0",
       "license": "MIT",
       "component": "Collaboration service",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@hocuspocus/extension-database/v/4.9.0"
+      "url": "https://www.npmjs.com/package/@hocuspocus/extension-database/v/4.11.0"
     },
     {
       "ecosystem": "npm",
       "name": "@hocuspocus/server",
-      "version": "4.9.0",
+      "version": "4.11.0",
       "license": "MIT",
       "component": "Collaboration service",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@hocuspocus/server/v/4.9.0"
+      "url": "https://www.npmjs.com/package/@hocuspocus/server/v/4.11.0"
     },
     {
       "ecosystem": "npm",
@@ -238,11 +238,11 @@
     {
       "ecosystem": "npm",
       "name": "tslib",
-      "version": "2.8.1",
+      "version": "2.9.1",
       "license": "0BSD",
       "component": "Collaboration service",
       "direct": false,
-      "url": "https://www.npmjs.com/package/tslib/v/2.8.1"
+      "url": "https://www.npmjs.com/package/tslib/v/2.9.1"
     },
     {
       "ecosystem": "npm",
@@ -372,11 +372,11 @@
     {
       "ecosystem": "NuGet",
       "name": "ExCSS",
-      "version": "4.3.1",
+      "version": "4.3.2",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ExCSS/4.3.1"
+      "url": "https://www.nuget.org/packages/ExCSS/4.3.2"
     },
     {
       "ecosystem": "NuGet",
@@ -453,56 +453,56 @@
     {
       "ecosystem": "NuGet",
       "name": "MailKit",
-      "version": "5.0.0",
+      "version": "5.2.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/MailKit/5.0.0"
+      "url": "https://www.nuget.org/packages/MailKit/5.2.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Markdig",
-      "version": "1.6.0",
+      "version": "1.8.0",
       "license": "BSD-2-Clause",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Markdig/1.6.0"
+      "url": "https://www.nuget.org/packages/Markdig/1.8.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.OpenIdConnect/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.OpenIdConnect/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.DataProtection.EntityFrameworkCore",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.DataProtection.EntityFrameworkCore/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.DataProtection.EntityFrameworkCore/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.OpenApi",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.OpenApi/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.AspNetCore.OpenApi/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Bcl.Cryptography",
-      "version": "10.0.2",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
-      "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/10.0.2"
+      "direct": true,
+      "url": "https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/10.0.16"
     },
     {
       "ecosystem": "NuGet",
@@ -570,47 +570,47 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore.Abstractions",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Abstractions/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Abstractions/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore.Analyzers",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Analyzers/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Analyzers/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore.Design",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Design/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Design/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.EntityFrameworkCore.Relational",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Relational/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Relational/10.0.16"
     },
     {
       "ecosystem": "NuGet",
@@ -624,20 +624,20 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.DependencyModel",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.DependencyModel/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.DependencyModel/10.0.16"
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.15"
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.16"
     },
     {
       "ecosystem": "NuGet",
@@ -714,38 +714,38 @@
     {
       "ecosystem": "NuGet",
       "name": "MimeKit.Core",
-      "version": "5.0.0",
+      "version": "5.2.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/MimeKit.Core/5.0.0"
+      "url": "https://www.nuget.org/packages/MimeKit.Core/5.2.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol/2.4.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol/2.4.1"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.AspNetCore",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.4.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.4.1"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.Core",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol.Core/2.4.0"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol.Core/2.4.1"
     },
     {
       "ecosystem": "NuGet",
@@ -795,11 +795,11 @@
     {
       "ecosystem": "NuGet",
       "name": "Scalar.AspNetCore",
-      "version": "3.4.1",
+      "version": "3.6.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Scalar.AspNetCore/3.4.1"
+      "url": "https://www.nuget.org/packages/Scalar.AspNetCore/3.6.0"
     },
     {
       "ecosystem": "Data",
@@ -814,92 +814,92 @@
     {
       "ecosystem": "NuGet",
       "name": "ShimSkiaSharp",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ShimSkiaSharp/5.2.4"
+      "url": "https://www.nuget.org/packages/ShimSkiaSharp/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp",
-      "version": "4.158.0",
+      "version": "4.159.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/SkiaSharp/4.158.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp/4.159.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.Linux.NoDependencies",
-      "version": "4.158.0",
+      "version": "4.159.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux.NoDependencies/4.158.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux.NoDependencies/4.159.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.macOS",
-      "version": "4.158.0",
+      "version": "4.159.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.macOS/4.158.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.macOS/4.159.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "SkiaSharp.NativeAssets.Win32",
-      "version": "4.158.0",
+      "version": "4.159.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.158.0"
+      "url": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.159.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Animation",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Animation/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Animation/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Custom",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MS-PL",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Custom/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Custom/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Model",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.Model/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Model/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.SceneGraph",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Svg.SceneGraph/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.SceneGraph/6.0.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "Svg.Skia",
-      "version": "5.2.4",
+      "version": "6.0.0",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Svg.Skia/5.2.4"
+      "url": "https://www.nuget.org/packages/Svg.Skia/6.0.0"
     },
     {
       "ecosystem": "NuGet",
@@ -1102,29 +1102,29 @@
     {
       "ecosystem": "npm",
       "name": "@fontsource-variable/archivo",
-      "version": "5.3.0",
+      "version": "5.3.1",
       "license": "OFL-1.1",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@fontsource-variable/archivo/v/5.3.0"
+      "url": "https://www.npmjs.com/package/@fontsource-variable/archivo/v/5.3.1"
     },
     {
       "ecosystem": "npm",
       "name": "@hocuspocus/common",
-      "version": "4.9.0",
+      "version": "4.11.0",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@hocuspocus/common/v/4.9.0"
+      "url": "https://www.npmjs.com/package/@hocuspocus/common/v/4.11.0"
     },
     {
       "ecosystem": "npm",
       "name": "@hocuspocus/provider",
-      "version": "4.9.0",
+      "version": "4.11.0",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@hocuspocus/provider/v/4.9.0"
+      "url": "https://www.npmjs.com/package/@hocuspocus/provider/v/4.11.0"
     },
     {
       "ecosystem": "npm",
@@ -1165,362 +1165,362 @@
     {
       "ecosystem": "npm",
       "name": "@tiptap/core",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/core/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/core/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-blockquote",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-blockquote/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-blockquote/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-bold",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-bold/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-bold/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-bubble-menu",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-bubble-menu/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-bubble-menu/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-bullet-list",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-bullet-list/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-bullet-list/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-code",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-code/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-code/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-code-block",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-code-block/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-code-block/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-code-block-lowlight",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-code-block-lowlight/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-code-block-lowlight/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-collaboration",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-collaboration/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-collaboration/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-collaboration-caret",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-collaboration-caret/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-collaboration-caret/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-document",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-document/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-document/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-dropcursor",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-dropcursor/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-dropcursor/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-floating-menu",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-floating-menu/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-floating-menu/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-gapcursor",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-gapcursor/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-gapcursor/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-hard-break",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-hard-break/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-hard-break/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-heading",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-heading/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-heading/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-highlight",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-highlight/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-highlight/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-horizontal-rule",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-horizontal-rule/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-horizontal-rule/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-image",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-image/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-image/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-italic",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-italic/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-italic/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-link",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-link/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-link/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-list",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-list/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-list/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-list-item",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-list-item/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-list-item/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-list-keymap",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-list-keymap/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-list-keymap/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-ordered-list",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-ordered-list/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-ordered-list/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-paragraph",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-paragraph/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-paragraph/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-strike",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-strike/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-strike/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-subscript",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-subscript/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-subscript/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-superscript",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-superscript/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-superscript/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-table",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-table/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-table/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-task-item",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-task-item/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-task-item/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-task-list",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-task-list/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-task-list/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-text",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-text/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-text/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-text-align",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-text-align/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-text-align/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extension-underline",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extension-underline/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extension-underline/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/extensions",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@tiptap/extensions/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/extensions/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/pm",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/pm/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/pm/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/react",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/react/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/react/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/starter-kit",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/starter-kit/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/starter-kit/v/3.35.3"
     },
     {
       "ecosystem": "npm",
       "name": "@tiptap/suggestion",
-      "version": "3.35.1",
+      "version": "3.35.3",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@tiptap/suggestion/v/3.35.1"
+      "url": "https://www.npmjs.com/package/@tiptap/suggestion/v/3.35.3"
     },
     {
       "ecosystem": "npm",
@@ -1840,11 +1840,11 @@
     {
       "ecosystem": "npm",
       "name": "@types/node",
-      "version": "26.6.11",
+      "version": "26.6.12",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@types/node/v/26.6.11"
+      "url": "https://www.npmjs.com/package/@types/node/v/26.6.12"
     },
     {
       "ecosystem": "npm",
@@ -1858,11 +1858,11 @@
     {
       "ecosystem": "npm",
       "name": "@types/react",
-      "version": "19.3.3",
+      "version": "19.3.4",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@types/react/v/19.3.3"
+      "url": "https://www.npmjs.com/package/@types/react/v/19.3.4"
     },
     {
       "ecosystem": "npm",
@@ -2461,11 +2461,11 @@
     {
       "ecosystem": "npm",
       "name": "es-toolkit",
-      "version": "1.52.0",
+      "version": "1.54.0",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/es-toolkit/v/1.52.0"
+      "url": "https://www.npmjs.com/package/es-toolkit/v/1.54.0"
     },
     {
       "ecosystem": "npm",
@@ -2515,11 +2515,11 @@
     {
       "ecosystem": "npm",
       "name": "highlight.js",
-      "version": "11.12.0",
+      "version": "11.13.0",
       "license": "BSD-3-Clause",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/highlight.js/v/11.12.0"
+      "url": "https://www.npmjs.com/package/highlight.js/v/11.13.0"
     },
     {
       "ecosystem": "npm",
@@ -2911,20 +2911,20 @@
     {
       "ecosystem": "npm",
       "name": "react-router",
-      "version": "7.18.7",
+      "version": "7.18.8",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/react-router/v/7.18.7"
+      "url": "https://www.npmjs.com/package/react-router/v/7.18.8"
     },
     {
       "ecosystem": "npm",
       "name": "react-router-dom",
-      "version": "7.18.7",
+      "version": "7.18.8",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/react-router-dom/v/7.18.7"
+      "url": "https://www.npmjs.com/package/react-router-dom/v/7.18.8"
     },
     {
       "ecosystem": "npm",

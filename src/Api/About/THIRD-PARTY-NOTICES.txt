@@ -7,9 +7,9 @@ metadata. Container base images are not included here: each image carries
 its own notices.
 
 ------------------------------------------------------------------------------
-@hocuspocus/common 4.9.0 (npm)
+@hocuspocus/common 4.11.0 (npm)
 License: MIT
-https://www.npmjs.com/package/@hocuspocus/common/v/4.9.0
+https://www.npmjs.com/package/@hocuspocus/common/v/4.11.0
 
 MIT License
 
@@ -34,9 +34,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@hocuspocus/extension-database 4.9.0 (npm)
+@hocuspocus/extension-database 4.11.0 (npm)
 License: MIT
-https://www.npmjs.com/package/@hocuspocus/extension-database/v/4.9.0
+https://www.npmjs.com/package/@hocuspocus/extension-database/v/4.11.0
 
 MIT License
 
@@ -61,9 +61,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@hocuspocus/server 4.9.0 (npm)
+@hocuspocus/server 4.11.0 (npm)
 License: MIT
-https://www.npmjs.com/package/@hocuspocus/server/v/4.9.0
+https://www.npmjs.com/package/@hocuspocus/server/v/4.11.0
 
 MIT License
 
@@ -712,9 +712,9 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ------------------------------------------------------------------------------
-tslib 2.8.1 (npm)
+tslib 2.9.1 (npm)
 License: 0BSD
-https://www.npmjs.com/package/tslib/v/2.8.1
+https://www.npmjs.com/package/tslib/v/2.9.1
 
 Copyright (c) Microsoft Corporation.
 
@@ -1051,9 +1051,9 @@ Its NOTICE: notice 1 at the end of this file.
 Its ThirdPartyNotices.txt: notice 2 at the end of this file.
 
 ------------------------------------------------------------------------------
-ExCSS 4.3.1 (NuGet)
+ExCSS 4.3.2 (NuGet)
 License: MIT
-https://www.nuget.org/packages/ExCSS/4.3.1
+https://www.nuget.org/packages/ExCSS/4.3.2
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1242,9 +1242,9 @@ under a Creative Commons Attributeion 4.0 International
 License, http://creativecommons.org/licenses/by/4.0/.
 
 ------------------------------------------------------------------------------
-MailKit 5.0.0 (NuGet)
+MailKit 5.2.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/MailKit/5.0.0
+https://www.nuget.org/packages/MailKit/5.2.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1271,9 +1271,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Markdig 1.6.0 (NuGet)
+Markdig 1.8.0 (NuGet)
 License: BSD-2-Clause
-https://www.nuget.org/packages/Markdig/1.6.0
+https://www.nuget.org/packages/Markdig/1.8.0
 
 This package ships no license file; this is the standard BSD-2-Clause license, with the copyright notice from the package's metadata.
 
@@ -1302,9 +1302,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-Microsoft.AspNetCore.Authentication.OpenIdConnect 10.0.15 (NuGet)
+Microsoft.AspNetCore.Authentication.OpenIdConnect 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.OpenIdConnect/10.0.15
+https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.OpenIdConnect/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1333,9 +1333,9 @@ SOFTWARE.
 Its THIRD-PARTY-NOTICES.TXT: notice 4 at the end of this file.
 
 ------------------------------------------------------------------------------
-Microsoft.AspNetCore.DataProtection.EntityFrameworkCore 10.0.15 (NuGet)
+Microsoft.AspNetCore.DataProtection.EntityFrameworkCore 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.AspNetCore.DataProtection.EntityFrameworkCore/10.0.15
+https://www.nuget.org/packages/Microsoft.AspNetCore.DataProtection.EntityFrameworkCore/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1364,9 +1364,9 @@ SOFTWARE.
 Its THIRD-PARTY-NOTICES.TXT: notice 4 at the end of this file.
 
 ------------------------------------------------------------------------------
-Microsoft.AspNetCore.OpenApi 10.0.15 (NuGet)
+Microsoft.AspNetCore.OpenApi 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.AspNetCore.OpenApi/10.0.15
+https://www.nuget.org/packages/Microsoft.AspNetCore.OpenApi/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1395,9 +1395,9 @@ SOFTWARE.
 Its THIRD-PARTY-NOTICES.TXT: notice 4 at the end of this file.
 
 ------------------------------------------------------------------------------
-Microsoft.Bcl.Cryptography 10.0.2 (NuGet)
+Microsoft.Bcl.Cryptography 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/10.0.2
+https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1631,9 +1631,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Microsoft.EntityFrameworkCore 10.0.15 (NuGet)
+Microsoft.EntityFrameworkCore 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/10.0.15
+https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1660,9 +1660,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Microsoft.EntityFrameworkCore.Abstractions 10.0.15 (NuGet)
+Microsoft.EntityFrameworkCore.Abstractions 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Abstractions/10.0.15
+https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Abstractions/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1689,9 +1689,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Microsoft.EntityFrameworkCore.Analyzers 10.0.15 (NuGet)
+Microsoft.EntityFrameworkCore.Analyzers 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Analyzers/10.0.15
+https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Analyzers/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1718,9 +1718,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Microsoft.EntityFrameworkCore.Design 10.0.15 (NuGet)
+Microsoft.EntityFrameworkCore.Design 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Design/10.0.15
+https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Design/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1747,9 +1747,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Microsoft.EntityFrameworkCore.Relational 10.0.15 (NuGet)
+Microsoft.EntityFrameworkCore.Relational 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Relational/10.0.15
+https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Relational/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1805,9 +1805,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Microsoft.Extensions.DependencyModel 10.0.15 (NuGet)
+Microsoft.Extensions.DependencyModel 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.Extensions.DependencyModel/10.0.15
+https://www.nuget.org/packages/Microsoft.Extensions.DependencyModel/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -1836,9 +1836,9 @@ SOFTWARE.
 Its THIRD-PARTY-NOTICES.TXT: notice 5 at the end of this file.
 
 ------------------------------------------------------------------------------
-Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore 10.0.15 (NuGet)
+Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore 10.0.16 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.15
+https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.16
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2101,9 +2101,9 @@ SOFTWARE.
 Its NOTICE: notice 7 at the end of this file.
 
 ------------------------------------------------------------------------------
-MimeKit.Core 5.0.0 (NuGet)
+MimeKit.Core 5.2.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/MimeKit.Core/5.0.0
+https://www.nuget.org/packages/MimeKit.Core/5.2.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2130,9 +2130,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-ModelContextProtocol 2.4.0 (NuGet)
+ModelContextProtocol 2.4.1 (NuGet)
 License: Apache-2.0
-https://www.nuget.org/packages/ModelContextProtocol/2.4.0
+https://www.nuget.org/packages/ModelContextProtocol/2.4.1
 
 This package ships no license file; this is the standard Apache-2.0 license, with the copyright notice from the package's metadata.
 
@@ -2141,9 +2141,9 @@ This package ships no license file; this is the standard Apache-2.0 license, wit
 Licensed under the Apache License, Version 2.0, whose full text is at the end of this file.
 
 ------------------------------------------------------------------------------
-ModelContextProtocol.AspNetCore 2.4.0 (NuGet)
+ModelContextProtocol.AspNetCore 2.4.1 (NuGet)
 License: Apache-2.0
-https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.4.0
+https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.4.1
 
 This package ships no license file; this is the standard Apache-2.0 license, with the copyright notice from the package's metadata.
 
@@ -2152,9 +2152,9 @@ This package ships no license file; this is the standard Apache-2.0 license, wit
 Licensed under the Apache License, Version 2.0, whose full text is at the end of this file.
 
 ------------------------------------------------------------------------------
-ModelContextProtocol.Core 2.4.0 (NuGet)
+ModelContextProtocol.Core 2.4.1 (NuGet)
 License: Apache-2.0
-https://www.nuget.org/packages/ModelContextProtocol.Core/2.4.0
+https://www.nuget.org/packages/ModelContextProtocol.Core/2.4.1
 
 This package ships no license file; this is the standard Apache-2.0 license, with the copyright notice from the package's metadata.
 
@@ -2295,9 +2295,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Scalar.AspNetCore 3.4.1 (NuGet)
+Scalar.AspNetCore 3.6.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Scalar.AspNetCore/3.4.1
+https://www.nuget.org/packages/Scalar.AspNetCore/3.6.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2356,9 +2356,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-ShimSkiaSharp 5.2.4 (NuGet)
+ShimSkiaSharp 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/ShimSkiaSharp/5.2.4
+https://www.nuget.org/packages/ShimSkiaSharp/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2385,9 +2385,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-SkiaSharp 4.158.0 (NuGet)
+SkiaSharp 4.159.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/SkiaSharp/4.158.0
+https://www.nuget.org/packages/SkiaSharp/4.159.0
 
 Copyright (c) 2015-2016 Xamarin, Inc.
 Copyright (c) 2017-2018 Microsoft Corporation.
@@ -2410,36 +2410,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-SkiaSharp.NativeAssets.Linux.NoDependencies 4.158.0 (NuGet)
+SkiaSharp.NativeAssets.Linux.NoDependencies 4.159.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux.NoDependencies/4.158.0
-
-Copyright (c) 2015-2016 Xamarin, Inc.
-Copyright (c) 2017-2018 Microsoft Corporation.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of
-this software and associated documentation files (the "Software"), to deal in
-the Software without restriction, including without limitation the rights to
-use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software is furnished to do so,
-subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
-COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
-IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
-CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-Its THIRD-PARTY-NOTICES.txt: notice 8 at the end of this file.
-
-------------------------------------------------------------------------------
-SkiaSharp.NativeAssets.macOS 4.158.0 (NuGet)
-License: MIT
-https://www.nuget.org/packages/SkiaSharp.NativeAssets.macOS/4.158.0
+https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux.NoDependencies/4.159.0
 
 Copyright (c) 2015-2016 Xamarin, Inc.
 Copyright (c) 2017-2018 Microsoft Corporation.
@@ -2464,9 +2437,9 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 Its THIRD-PARTY-NOTICES.txt: notice 8 at the end of this file.
 
 ------------------------------------------------------------------------------
-SkiaSharp.NativeAssets.Win32 4.158.0 (NuGet)
+SkiaSharp.NativeAssets.macOS 4.159.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.158.0
+https://www.nuget.org/packages/SkiaSharp.NativeAssets.macOS/4.159.0
 
 Copyright (c) 2015-2016 Xamarin, Inc.
 Copyright (c) 2017-2018 Microsoft Corporation.
@@ -2491,9 +2464,36 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 Its THIRD-PARTY-NOTICES.txt: notice 8 at the end of this file.
 
 ------------------------------------------------------------------------------
-Svg.Animation 5.2.4 (NuGet)
+SkiaSharp.NativeAssets.Win32 4.159.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Svg.Animation/5.2.4
+https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.159.0
+
+Copyright (c) 2015-2016 Xamarin, Inc.
+Copyright (c) 2017-2018 Microsoft Corporation.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Its THIRD-PARTY-NOTICES.txt: notice 8 at the end of this file.
+
+------------------------------------------------------------------------------
+Svg.Animation 6.0.0 (NuGet)
+License: MIT
+https://www.nuget.org/packages/Svg.Animation/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2520,9 +2520,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Svg.Custom 5.2.4 (NuGet)
+Svg.Custom 6.0.0 (NuGet)
 License: MS-PL
-https://www.nuget.org/packages/Svg.Custom/5.2.4
+https://www.nuget.org/packages/Svg.Custom/6.0.0
 
 This package ships no license file; this is the standard MS-PL license, with the copyright notice from the package's metadata.
 
@@ -2561,9 +2561,9 @@ A "contributor" is any person that distributes its contribution under this licen
 (E) The software is licensed "as-is." You bear the risk of using it. The contributors give no express warranties, guarantees or conditions. You may have additional consumer rights under your local laws which this license cannot change. To the extent permitted under your local laws, the contributors exclude the implied warranties of merchantability, fitness for a particular purpose and non-infringement.
 
 ------------------------------------------------------------------------------
-Svg.Model 5.2.4 (NuGet)
+Svg.Model 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Svg.Model/5.2.4
+https://www.nuget.org/packages/Svg.Model/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2590,9 +2590,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Svg.SceneGraph 5.2.4 (NuGet)
+Svg.SceneGraph 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Svg.SceneGraph/5.2.4
+https://www.nuget.org/packages/Svg.SceneGraph/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -2619,9 +2619,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Svg.Skia 5.2.4 (NuGet)
+Svg.Skia 6.0.0 (NuGet)
 License: MIT
-https://www.nuget.org/packages/Svg.Skia/5.2.4
+https://www.nuget.org/packages/Svg.Skia/6.0.0
 
 This package ships no license file; this is the standard MIT license, with the copyright notice from the package's metadata.
 
@@ -4169,9 +4169,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-@fontsource-variable/archivo 5.3.0 (npm)
+@fontsource-variable/archivo 5.3.1 (npm)
 License: OFL-1.1
-https://www.npmjs.com/package/@fontsource-variable/archivo/v/5.3.0
+https://www.npmjs.com/package/@fontsource-variable/archivo/v/5.3.1
 
 Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo) Archivo-Italic[wdth,wght].ttf: Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
 
@@ -4268,9 +4268,9 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ------------------------------------------------------------------------------
-@hocuspocus/provider 4.9.0 (npm)
+@hocuspocus/provider 4.11.0 (npm)
 License: MIT
-https://www.npmjs.com/package/@hocuspocus/provider/v/4.9.0
+https://www.npmjs.com/package/@hocuspocus/provider/v/4.11.0
 
 MIT License
 
@@ -4403,9 +4403,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/core 3.35.1 (npm)
+@tiptap/core 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/core/v/3.35.1
+https://www.npmjs.com/package/@tiptap/core/v/3.35.3
 
 MIT License
 
@@ -4430,9 +4430,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-blockquote 3.35.1 (npm)
+@tiptap/extension-blockquote 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-blockquote/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-blockquote/v/3.35.3
 
 MIT License
 
@@ -4457,9 +4457,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-bold 3.35.1 (npm)
+@tiptap/extension-bold 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-bold/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-bold/v/3.35.3
 
 MIT License
 
@@ -4484,9 +4484,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-bubble-menu 3.35.1 (npm)
+@tiptap/extension-bubble-menu 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-bubble-menu/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-bubble-menu/v/3.35.3
 
 MIT License
 
@@ -4511,9 +4511,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-bullet-list 3.35.1 (npm)
+@tiptap/extension-bullet-list 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-bullet-list/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-bullet-list/v/3.35.3
 
 MIT License
 
@@ -4538,9 +4538,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-code 3.35.1 (npm)
+@tiptap/extension-code 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-code/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-code/v/3.35.3
 
 MIT License
 
@@ -4565,9 +4565,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-code-block 3.35.1 (npm)
+@tiptap/extension-code-block 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-code-block/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-code-block/v/3.35.3
 
 MIT License
 
@@ -4592,9 +4592,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-code-block-lowlight 3.35.1 (npm)
+@tiptap/extension-code-block-lowlight 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-code-block-lowlight/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-code-block-lowlight/v/3.35.3
 
 MIT License
 
@@ -4619,9 +4619,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-collaboration 3.35.1 (npm)
+@tiptap/extension-collaboration 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-collaboration/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-collaboration/v/3.35.3
 
 MIT License
 
@@ -4646,9 +4646,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-collaboration-caret 3.35.1 (npm)
+@tiptap/extension-collaboration-caret 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-collaboration-caret/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-collaboration-caret/v/3.35.3
 
 MIT License
 
@@ -4673,9 +4673,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-document 3.35.1 (npm)
+@tiptap/extension-document 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-document/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-document/v/3.35.3
 
 MIT License
 
@@ -4700,9 +4700,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-dropcursor 3.35.1 (npm)
+@tiptap/extension-dropcursor 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-dropcursor/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-dropcursor/v/3.35.3
 
 MIT License
 
@@ -4727,9 +4727,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-floating-menu 3.35.1 (npm)
+@tiptap/extension-floating-menu 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-floating-menu/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-floating-menu/v/3.35.3
 
 MIT License
 
@@ -4754,9 +4754,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-gapcursor 3.35.1 (npm)
+@tiptap/extension-gapcursor 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-gapcursor/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-gapcursor/v/3.35.3
 
 MIT License
 
@@ -4781,9 +4781,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-hard-break 3.35.1 (npm)
+@tiptap/extension-hard-break 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-hard-break/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-hard-break/v/3.35.3
 
 MIT License
 
@@ -4808,9 +4808,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-heading 3.35.1 (npm)
+@tiptap/extension-heading 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-heading/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-heading/v/3.35.3
 
 MIT License
 
@@ -4835,9 +4835,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-highlight 3.35.1 (npm)
+@tiptap/extension-highlight 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-highlight/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-highlight/v/3.35.3
 
 MIT License
 
@@ -4862,9 +4862,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-horizontal-rule 3.35.1 (npm)
+@tiptap/extension-horizontal-rule 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-horizontal-rule/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-horizontal-rule/v/3.35.3
 
 MIT License
 
@@ -4889,9 +4889,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-image 3.35.1 (npm)
+@tiptap/extension-image 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-image/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-image/v/3.35.3
 
 MIT License
 
@@ -4916,9 +4916,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-italic 3.35.1 (npm)
+@tiptap/extension-italic 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-italic/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-italic/v/3.35.3
 
 MIT License
 
@@ -4943,9 +4943,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-link 3.35.1 (npm)
+@tiptap/extension-link 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-link/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-link/v/3.35.3
 
 MIT License
 
@@ -4970,9 +4970,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-list 3.35.1 (npm)
+@tiptap/extension-list 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-list/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-list/v/3.35.3
 
 MIT License
 
@@ -4997,9 +4997,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-list-item 3.35.1 (npm)
+@tiptap/extension-list-item 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-list-item/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-list-item/v/3.35.3
 
 MIT License
 
@@ -5024,9 +5024,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-list-keymap 3.35.1 (npm)
+@tiptap/extension-list-keymap 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-list-keymap/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-list-keymap/v/3.35.3
 
 MIT License
 
@@ -5051,9 +5051,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-ordered-list 3.35.1 (npm)
+@tiptap/extension-ordered-list 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-ordered-list/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-ordered-list/v/3.35.3
 
 MIT License
 
@@ -5078,9 +5078,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-paragraph 3.35.1 (npm)
+@tiptap/extension-paragraph 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-paragraph/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-paragraph/v/3.35.3
 
 MIT License
 
@@ -5105,9 +5105,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-strike 3.35.1 (npm)
+@tiptap/extension-strike 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-strike/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-strike/v/3.35.3
 
 MIT License
 
@@ -5132,9 +5132,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-subscript 3.35.1 (npm)
+@tiptap/extension-subscript 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-subscript/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-subscript/v/3.35.3
 
 MIT License
 
@@ -5159,9 +5159,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-superscript 3.35.1 (npm)
+@tiptap/extension-superscript 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-superscript/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-superscript/v/3.35.3
 
 MIT License
 
@@ -5186,9 +5186,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-table 3.35.1 (npm)
+@tiptap/extension-table 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-table/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-table/v/3.35.3
 
 MIT License
 
@@ -5213,9 +5213,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-task-item 3.35.1 (npm)
+@tiptap/extension-task-item 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-task-item/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-task-item/v/3.35.3
 
 MIT License
 
@@ -5240,9 +5240,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-task-list 3.35.1 (npm)
+@tiptap/extension-task-list 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-task-list/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-task-list/v/3.35.3
 
 MIT License
 
@@ -5267,9 +5267,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-text 3.35.1 (npm)
+@tiptap/extension-text 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-text/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-text/v/3.35.3
 
 MIT License
 
@@ -5294,9 +5294,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-text-align 3.35.1 (npm)
+@tiptap/extension-text-align 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-text-align/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-text-align/v/3.35.3
 
 MIT License
 
@@ -5321,9 +5321,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extension-underline 3.35.1 (npm)
+@tiptap/extension-underline 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extension-underline/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extension-underline/v/3.35.3
 
 MIT License
 
@@ -5348,9 +5348,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/extensions 3.35.1 (npm)
+@tiptap/extensions 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/extensions/v/3.35.1
+https://www.npmjs.com/package/@tiptap/extensions/v/3.35.3
 
 MIT License
 
@@ -5375,9 +5375,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/pm 3.35.1 (npm)
+@tiptap/pm 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/pm/v/3.35.1
+https://www.npmjs.com/package/@tiptap/pm/v/3.35.3
 
 MIT License
 
@@ -5402,9 +5402,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/react 3.35.1 (npm)
+@tiptap/react 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/react/v/3.35.1
+https://www.npmjs.com/package/@tiptap/react/v/3.35.3
 
 MIT License
 
@@ -5429,9 +5429,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/starter-kit 3.35.1 (npm)
+@tiptap/starter-kit 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/starter-kit/v/3.35.1
+https://www.npmjs.com/package/@tiptap/starter-kit/v/3.35.3
 
 MIT License
 
@@ -5456,9 +5456,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-@tiptap/suggestion 3.35.1 (npm)
+@tiptap/suggestion 3.35.3 (npm)
 License: MIT
-https://www.npmjs.com/package/@tiptap/suggestion/v/3.35.1
+https://www.npmjs.com/package/@tiptap/suggestion/v/3.35.3
 
 MIT License
 
@@ -6429,9 +6429,9 @@ MIT License
     SOFTWARE
 
 ------------------------------------------------------------------------------
-@types/node 26.6.11 (npm)
+@types/node 26.6.12 (npm)
 License: MIT
-https://www.npmjs.com/package/@types/node/v/26.6.11
+https://www.npmjs.com/package/@types/node/v/26.6.12
 
 MIT License
 
@@ -6483,9 +6483,9 @@ MIT License
     SOFTWARE
 
 ------------------------------------------------------------------------------
-@types/react 19.3.3 (npm)
+@types/react 19.3.4 (npm)
 License: MIT
-https://www.npmjs.com/package/@types/react/v/19.3.3
+https://www.npmjs.com/package/@types/react/v/19.3.4
 
 MIT License
 
@@ -8656,9 +8656,9 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-es-toolkit 1.52.0 (npm)
+es-toolkit 1.54.0 (npm)
 License: MIT
-https://www.npmjs.com/package/es-toolkit/v/1.52.0
+https://www.npmjs.com/package/es-toolkit/v/1.54.0
 
 MIT License
 
@@ -8801,9 +8801,9 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ------------------------------------------------------------------------------
-highlight.js 11.12.0 (npm)
+highlight.js 11.13.0 (npm)
 License: BSD-3-Clause
-https://www.npmjs.com/package/highlight.js/v/11.12.0
+https://www.npmjs.com/package/highlight.js/v/11.13.0
 
 BSD 3-Clause License
 
@@ -9866,9 +9866,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-react-router 7.18.7 (npm)
+react-router 7.18.8 (npm)
 License: MIT
-https://www.npmjs.com/package/react-router/v/7.18.7
+https://www.npmjs.com/package/react-router/v/7.18.8
 
 MIT License
 
@@ -9895,9 +9895,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-react-router-dom 7.18.7 (npm)
+react-router-dom 7.18.8 (npm)
 License: MIT
-https://www.npmjs.com/package/react-router-dom/v/7.18.7
+https://www.npmjs.com/package/react-router-dom/v/7.18.8
 
 MIT License
 
@@ -10296,6 +10296,24 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+------------------------------------------------------------------------------
+tslib 2.8.1 (npm)
+License: 0BSD
+https://www.npmjs.com/package/tslib/v/2.8.1
+
+Copyright (c) Microsoft Corporation.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY
+AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
+OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
 
 ------------------------------------------------------------------------------
 undici-types 8.9.0 (npm)
@@ -14406,6 +14424,112 @@ not be used in advertising or otherwise to promote the sale, use or other
 dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
 
+License notice for ICU
+-------------------------------
+
+https://github.com/dotnet/icu/blob/58e2e000169550ff39d0aaae7e105377279e9b75/icu/icu4c/LICENSE
+
+For the main ICU license, see "License notice for Unicode data" above.
+
+Third-Party Software Licenses
+
+This section contains third-party software notices and/or additional
+terms for licensed third-party software components included within ICU
+libraries.
+
+----------------------------------------------------------------------
+
+ICU License - ICU 1.8.1 to ICU 57.1
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright (c) 1995-2016 International Business Machines Corporation and others
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, and/or sell copies of the Software, and to permit persons
+to whom the Software is furnished to do so, provided that the above
+copyright notice(s) and this permission notice appear in all copies of
+the Software and that both the above copyright notice(s) and this
+permission notice appear in supporting documentation.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF THIRD PARTY RIGHTS. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+HOLDERS INCLUDED IN THIS NOTICE BE LIABLE FOR ANY CLAIM, OR ANY
+SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES, OR ANY DAMAGES WHATSOEVER
+RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF
+CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
+CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder
+shall not be used in advertising or otherwise to promote the sale, use
+or other dealings in this Software without prior written authorization
+of the copyright holder.
+
+All trademarks and registered trademarks mentioned herein are the
+property of their respective owners.
+
+----------------------------------------------------------------------
+
+Time Zone Database
+
+  ICU uses the public domain data and code derived from Time Zone
+Database for its time zone support. The ownership of the TZ database
+is explained in BCP 175: Procedure for Maintaining the Time Zone
+Database section 7.
+
+ # 7.  Database Ownership
+ #
+ #    The TZ database itself is not an IETF Contribution or an IETF
+ #    document.  Rather it is a pre-existing and regularly updated work
+ #    that is in the public domain, and is intended to remain in the
+ #    public domain.  Therefore, BCPs 78 [RFC5378] and 79 [RFC3979] do
+ #    not apply to the TZ Database or contributions that individuals make
+ #    to it.  Should any claims be made and substantiated against the TZ
+ #    Database, the organization that is providing the IANA
+ #    Considerations defined in this RFC, under the memorandum of
+ #    understanding with the IETF, currently ICANN, may act in accordance
+ #    with all competent court orders.  No ownership claims will be made
+ #    by ICANN or the IETF Trust on the database or the code.  Any person
+ #    making a contribution to the database or code waives all rights to
+ #    future claims in that contribution or in the TZ Database.
+
+----------------------------------------------------------------------
+
+Google double-conversion
+
+Copyright 2006-2011, the V8 project authors. All rights reserved.
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+      copyright notice, this list of conditions and the following
+      disclaimer in the documentation and/or other materials provided
+      with the distribution.
+    * Neither the name of Google Inc. nor the names of its
+      contributors may be used to endorse or promote products derived
+      from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
 License notice for zlib-ng
 -----------------------
 
@@ -15511,7 +15635,7 @@ Algorithms", Cassio Neri and Lorenz Schneider. https://arxiv.org/pdf/2102.06959.
 License notice for amd/aocl-libm-ose
 -------------------------------
 
-Copyright (C) 2008-2020 Advanced Micro Devices, Inc. All rights reserved.
+Copyright (C) 2008-2022 Advanced Micro Devices, Inc. All rights reserved.
 
 Redistribution and use in source and binary forms, with or without modification,
 are permitted provided that the following conditions are met:
