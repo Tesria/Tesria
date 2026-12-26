@@ -449,6 +449,12 @@ export async function build({ top, page, doc, p, h, text, bold, italic, code, ul
       li(p(b('An exported site’s page filter can be cleared'), ' with the same button as in the app. It was missing, and the browser’s own was hidden.')),
       li(p(b('The page tree’s drag and drop'), ' uses the newest version of its library, checked on phones and desktops.')),
     ),
+    h(2, '0.8.10'),
+    p('Released December 25, 2026. A security update: 0.8.9 on a newer .NET, with its libraries brought up to date, and nothing else changed. Update soon, above all if people can reach your Tesria from the internet. Download the new ', c('tesria-deploy.zip'), ' and unzip it over your Tesria folder as usual; see ', pageLink('Upgrading'), '.'),
+    ul(
+      li(p(b('.NET'), ' is updated to fix a security flaw: a crafted request could keep the server busy, without signing in.')),
+      li(p(b('Email and diagrams'), ' use newer versions of their libraries, with security fixes of their own.')),
+    ),
     h(2, '0.8.9'),
     p('Released November 27, 2026. A library update: 0.8.8 with its libraries brought up to date, and nothing else changed. Download the new ', c('tesria-deploy.zip'), ' and unzip it over your Tesria folder as usual; see ', pageLink('Upgrading'), '.'),
     ul(
