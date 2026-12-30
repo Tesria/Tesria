@@ -1102,11 +1102,11 @@
     {
       "ecosystem": "npm",
       "name": "@fontsource-variable/archivo",
-      "version": "5.3.1",
+      "version": "6.0.1",
       "license": "OFL-1.1",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/@fontsource-variable/archivo/v/5.3.1"
+      "url": "https://www.npmjs.com/package/@fontsource-variable/archivo/v/6.0.1"
     },
     {
       "ecosystem": "npm",
