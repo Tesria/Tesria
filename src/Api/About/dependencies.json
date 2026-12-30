@@ -975,69 +975,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "@antfu/install-pkg",
-      "version": "2.0.1",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@antfu/install-pkg/v/2.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@braintree/sanitize-url",
-      "version": "7.1.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@braintree/sanitize-url/v/7.1.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@chevrotain/cst-dts-gen",
-      "version": "13.2.0",
-      "license": "Apache-2.0",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@chevrotain/cst-dts-gen/v/13.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@chevrotain/gast",
-      "version": "13.2.0",
-      "license": "Apache-2.0",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@chevrotain/gast/v/13.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@chevrotain/regexp-to-ast",
-      "version": "13.2.0",
-      "license": "Apache-2.0",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@chevrotain/regexp-to-ast/v/13.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@chevrotain/types",
-      "version": "13.2.0",
-      "license": "Apache-2.0",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@chevrotain/types/v/13.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@chevrotain/utils",
-      "version": "13.2.0",
-      "license": "Apache-2.0",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@chevrotain/utils/v/13.2.0"
-    },
-    {
-      "ecosystem": "npm",
       "name": "@dnd-kit/accessibility",
       "version": "3.1.1",
       "license": "MIT",
@@ -1128,24 +1065,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "@iconify/types",
-      "version": "2.0.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@iconify/types/v/2.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@iconify/utils",
-      "version": "3.1.7",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@iconify/utils/v/3.1.7"
-    },
-    {
-      "ecosystem": "npm",
       "name": "@lifeomic/attempt",
       "version": "3.1.0",
       "license": "MIT",
@@ -1155,12 +1074,336 @@
     },
     {
       "ecosystem": "npm",
-      "name": "@mermaid-js/parser",
-      "version": "2.0.1",
+      "name": "@mermaid-js/core",
+      "version": "13.0.0",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
-      "url": "https://www.npmjs.com/package/@mermaid-js/parser/v/2.0.1"
+      "url": "https://www.npmjs.com/package/@mermaid-js/core/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-agentflow",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-agentflow/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-architecture",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-architecture/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-block",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-block/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-c4",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-c4/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-class",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-class/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-cynefin",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-cynefin/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-er",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-er/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-eventmodeling",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-eventmodeling/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-flowchart",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-flowchart/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-gantt",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-gantt/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-gitgraph",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-gitgraph/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-info",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-info/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-ishikawa",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-ishikawa/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-journey",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-journey/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-json",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-json/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-kanban",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-kanban/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-mindmap",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-mindmap/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-packet",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-packet/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-pie",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-pie/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-quadrant",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-quadrant/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-radar",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-radar/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-railroad",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-railroad/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-requirement",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-requirement/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-sankey",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-sankey/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-sequence",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-sequence/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-state",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-state/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-timeline",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-timeline/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-treemap",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-treemap/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-treeview",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-treeview/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-usecase",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-usecase/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-venn",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-venn/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-wardley",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-wardley/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-xychart",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-xychart/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/diagram-zenuml",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/diagram-zenuml/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/mermaid-base",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/mermaid-base/v/13.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@mermaid-js/shared",
+      "version": "13.0.0",
+      "license": "MIT",
+      "component": "Web app",
+      "direct": false,
+      "url": "https://www.npmjs.com/package/@mermaid-js/shared/v/13.0.0"
     },
     {
       "ecosystem": "npm",
@@ -1533,294 +1776,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "@types/d3",
-      "version": "7.4.3",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3/v/7.4.3"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-array",
-      "version": "3.2.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-array/v/3.2.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-axis",
-      "version": "3.0.6",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-axis/v/3.0.6"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-brush",
-      "version": "3.0.6",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-brush/v/3.0.6"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-chord",
-      "version": "3.0.6",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-chord/v/3.0.6"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-color",
-      "version": "3.1.3",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-color/v/3.1.3"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-contour",
-      "version": "3.0.6",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-contour/v/3.0.6"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-delaunay",
-      "version": "6.0.4",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-delaunay/v/6.0.4"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-dispatch",
-      "version": "3.0.7",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-dispatch/v/3.0.7"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-drag",
-      "version": "3.0.7",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-drag/v/3.0.7"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-dsv",
-      "version": "3.0.7",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-dsv/v/3.0.7"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-ease",
-      "version": "3.0.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-ease/v/3.0.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-fetch",
-      "version": "3.0.7",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-fetch/v/3.0.7"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-force",
-      "version": "3.0.10",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-force/v/3.0.10"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-format",
-      "version": "3.0.4",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-format/v/3.0.4"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-geo",
-      "version": "3.1.1",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-geo/v/3.1.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-hierarchy",
-      "version": "3.1.7",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-hierarchy/v/3.1.7"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-interpolate",
-      "version": "3.0.4",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-interpolate/v/3.0.4"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-path",
-      "version": "3.1.1",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-path/v/3.1.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-polygon",
-      "version": "3.0.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-polygon/v/3.0.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-quadtree",
-      "version": "3.0.6",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-quadtree/v/3.0.6"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-random",
-      "version": "3.0.4",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-random/v/3.0.4"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-scale",
-      "version": "4.0.9",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-scale/v/4.0.9"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-scale-chromatic",
-      "version": "3.1.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-scale-chromatic/v/3.1.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-selection",
-      "version": "3.0.11",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-selection/v/3.0.11"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-shape",
-      "version": "3.2.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-shape/v/3.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-time",
-      "version": "3.0.4",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-time/v/3.0.4"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-time-format",
-      "version": "4.0.3",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-time-format/v/4.0.3"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-timer",
-      "version": "3.0.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-timer/v/3.0.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-transition",
-      "version": "3.0.9",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-transition/v/3.0.9"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/d3-zoom",
-      "version": "3.0.8",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/d3-zoom/v/3.0.8"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@types/geojson",
-      "version": "7946.0.16",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/geojson/v/7946.0.16"
-    },
-    {
-      "ecosystem": "npm",
       "name": "@types/hast",
       "version": "3.0.5",
       "license": "MIT",
@@ -1875,15 +1830,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "@types/trusted-types",
-      "version": "2.0.7",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@types/trusted-types/v/2.0.7"
-    },
-    {
-      "ecosystem": "npm",
       "name": "@types/unist",
       "version": "3.0.3",
       "license": "MIT",
@@ -1899,15 +1845,6 @@
       "component": "Web app",
       "direct": false,
       "url": "https://www.npmjs.com/package/@types/use-sync-external-store/v/0.0.6"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@upsetjs/venn.js",
-      "version": "2.0.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/@upsetjs/venn.js/v/2.0.0"
     },
     {
       "ecosystem": "npm",
@@ -1935,15 +1872,6 @@
       "component": "Web app",
       "direct": false,
       "url": "https://www.npmjs.com/package/camelcase/v/5.3.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "chevrotain",
-      "version": "13.2.0",
-      "license": "Apache-2.0",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/chevrotain/v/13.2.0"
     },
     {
       "ecosystem": "npm",
@@ -1983,39 +1911,12 @@
     },
     {
       "ecosystem": "npm",
-      "name": "commander",
-      "version": "7.2.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/commander/v/7.2.0"
-    },
-    {
-      "ecosystem": "npm",
       "name": "cookie",
       "version": "1.1.1",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
       "url": "https://www.npmjs.com/package/cookie/v/1.1.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "cose-base",
-      "version": "1.0.3",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/cose-base/v/1.0.3"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "cose-base",
-      "version": "2.2.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/cose-base/v/2.2.0"
     },
     {
       "ecosystem": "npm",
@@ -2028,381 +1929,12 @@
     },
     {
       "ecosystem": "npm",
-      "name": "cytoscape",
-      "version": "3.34.3",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/cytoscape/v/3.34.3"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "cytoscape-cose-bilkent",
-      "version": "4.1.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/cytoscape-cose-bilkent/v/4.1.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "cytoscape-fcose",
-      "version": "2.2.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/cytoscape-fcose/v/2.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3",
-      "version": "7.9.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3/v/7.9.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-array",
-      "version": "2.12.1",
-      "license": "BSD-3-Clause",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-array/v/2.12.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-array",
-      "version": "3.2.4",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-array/v/3.2.4"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-axis",
-      "version": "3.0.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-axis/v/3.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-brush",
-      "version": "3.0.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-brush/v/3.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-chord",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-chord/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-color",
-      "version": "3.1.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-color/v/3.1.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-contour",
-      "version": "4.0.2",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-contour/v/4.0.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-delaunay",
-      "version": "6.0.4",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-delaunay/v/6.0.4"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-dispatch",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-dispatch/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-drag",
-      "version": "3.0.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-drag/v/3.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-dsv",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-dsv/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-ease",
-      "version": "3.0.1",
-      "license": "BSD-3-Clause",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-ease/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-fetch",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-fetch/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-force",
-      "version": "3.0.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-force/v/3.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-format",
-      "version": "3.1.2",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-format/v/3.1.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-geo",
-      "version": "3.1.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-geo/v/3.1.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-hierarchy",
-      "version": "3.1.2",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-hierarchy/v/3.1.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-interpolate",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-interpolate/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-path",
-      "version": "1.0.9",
-      "license": "BSD-3-Clause",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-path/v/1.0.9"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-path",
-      "version": "3.1.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-path/v/3.1.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-polygon",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-polygon/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-quadtree",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-quadtree/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-random",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-random/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-sankey",
-      "version": "0.12.3",
-      "license": "BSD-3-Clause",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-sankey/v/0.12.3"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-scale",
-      "version": "4.0.2",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-scale/v/4.0.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-scale-chromatic",
-      "version": "3.1.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-scale-chromatic/v/3.1.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-selection",
-      "version": "3.0.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-selection/v/3.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-shape",
-      "version": "1.3.7",
-      "license": "BSD-3-Clause",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-shape/v/1.3.7"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-shape",
-      "version": "3.2.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-shape/v/3.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-time",
-      "version": "3.1.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-time/v/3.1.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-time-format",
-      "version": "4.1.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-time-format/v/4.1.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-timer",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-timer/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-transition",
-      "version": "3.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-transition/v/3.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "d3-zoom",
-      "version": "3.0.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/d3-zoom/v/3.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "dagre-d3-es",
-      "version": "7.0.14",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/dagre-d3-es/v/7.0.14"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "dayjs",
-      "version": "1.11.23",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/dayjs/v/1.11.23"
-    },
-    {
-      "ecosystem": "npm",
       "name": "decamelize",
       "version": "1.2.0",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
       "url": "https://www.npmjs.com/package/decamelize/v/1.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "delaunator",
-      "version": "5.1.0",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/delaunator/v/5.1.0"
     },
     {
       "ecosystem": "npm",
@@ -2433,39 +1965,12 @@
     },
     {
       "ecosystem": "npm",
-      "name": "dompurify",
-      "version": "3.5.1",
-      "license": "(MPL-2.0 OR Apache-2.0)",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/dompurify/v/3.5.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "elkjs",
-      "version": "0.12.1",
-      "license": "EPL-2.0 OR GPL-3.0-or-later",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/elkjs/v/0.12.1"
-    },
-    {
-      "ecosystem": "npm",
       "name": "emoji-regex",
       "version": "8.0.0",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
       "url": "https://www.npmjs.com/package/emoji-regex/v/8.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "es-toolkit",
-      "version": "1.54.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/es-toolkit/v/1.54.0"
     },
     {
       "ecosystem": "npm",
@@ -2496,15 +2001,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "hachure-fill",
-      "version": "0.5.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/hachure-fill/v/0.5.2"
-    },
-    {
-      "ecosystem": "npm",
       "name": "highlight.js",
       "version": "11.11.2",
       "license": "BSD-3-Clause",
@@ -2520,42 +2016,6 @@
       "component": "Web app",
       "direct": true,
       "url": "https://www.npmjs.com/package/highlight.js/v/11.13.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "iconv-lite",
-      "version": "0.6.3",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/iconv-lite/v/0.6.3"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "import-meta-resolve",
-      "version": "4.2.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/import-meta-resolve/v/4.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "internmap",
-      "version": "1.0.1",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/internmap/v/1.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "internmap",
-      "version": "2.0.3",
-      "license": "ISC",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/internmap/v/2.0.3"
     },
     {
       "ecosystem": "npm",
@@ -2586,33 +2046,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "khroma",
-      "version": "2.1.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/khroma/v/2.1.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "layout-base",
-      "version": "1.0.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/layout-base/v/1.0.2"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "layout-base",
-      "version": "2.0.1",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/layout-base/v/2.0.1"
-    },
-    {
-      "ecosystem": "npm",
       "name": "lib0",
       "version": "0.2.119",
       "license": "MIT",
@@ -2640,15 +2073,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "lodash-es",
-      "version": "4.18.1",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/lodash-es/v/4.18.1"
-    },
-    {
-      "ecosystem": "npm",
       "name": "lowlight",
       "version": "3.3.0",
       "license": "MIT",
@@ -2658,21 +2082,12 @@
     },
     {
       "ecosystem": "npm",
-      "name": "marked",
-      "version": "16.4.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/marked/v/16.4.2"
-    },
-    {
-      "ecosystem": "npm",
       "name": "mermaid",
-      "version": "12.4.0",
+      "version": "13.0.0",
       "license": "MIT",
       "component": "Web app",
       "direct": true,
-      "url": "https://www.npmjs.com/package/mermaid/v/12.4.0"
+      "url": "https://www.npmjs.com/package/mermaid/v/13.0.0"
     },
     {
       "ecosystem": "npm",
@@ -2712,24 +2127,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "package-manager-detector",
-      "version": "1.8.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/package-manager-detector/v/1.8.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "path-data-parser",
-      "version": "0.1.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/path-data-parser/v/0.1.0"
-    },
-    {
-      "ecosystem": "npm",
       "name": "path-exists",
       "version": "4.0.0",
       "license": "MIT",
@@ -2745,24 +2142,6 @@
       "component": "Web app",
       "direct": false,
       "url": "https://www.npmjs.com/package/pngjs/v/5.0.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "points-on-curve",
-      "version": "0.2.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/points-on-curve/v/0.2.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "points-on-path",
-      "version": "0.2.1",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/points-on-path/v/0.2.1"
     },
     {
       "ecosystem": "npm",
@@ -2946,48 +2325,12 @@
     },
     {
       "ecosystem": "npm",
-      "name": "robust-predicates",
-      "version": "3.0.3",
-      "license": "Unlicense",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/robust-predicates/v/3.0.3"
-    },
-    {
-      "ecosystem": "npm",
       "name": "rope-sequence",
       "version": "1.3.4",
       "license": "MIT",
       "component": "Web app",
       "direct": false,
       "url": "https://www.npmjs.com/package/rope-sequence/v/1.3.4"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "roughjs",
-      "version": "4.6.6",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/roughjs/v/4.6.6"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "rw",
-      "version": "1.3.3",
-      "license": "BSD-3-Clause",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/rw/v/1.3.3"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "safer-buffer",
-      "version": "2.1.2",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/safer-buffer/v/2.1.2"
     },
     {
       "ecosystem": "npm",
@@ -3033,33 +2376,6 @@
       "component": "Web app",
       "direct": false,
       "url": "https://www.npmjs.com/package/strip-ansi/v/6.0.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "stylis",
-      "version": "4.4.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/stylis/v/4.4.0"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "tinyexec",
-      "version": "1.3.1",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/tinyexec/v/1.3.1"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "ts-dedent",
-      "version": "2.3.0",
-      "license": "MIT",
-      "component": "Web app",
-      "direct": false,
-      "url": "https://www.npmjs.com/package/ts-dedent/v/2.3.0"
     },
     {
       "ecosystem": "npm",
