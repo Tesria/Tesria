@@ -498,11 +498,11 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Bcl.Cryptography",
-      "version": "10.0.16",
+      "version": "11.0.1",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/10.0.16"
+      "url": "https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/11.0.1"
     },
     {
       "ecosystem": "NuGet",
