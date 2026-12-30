@@ -453,11 +453,11 @@
     {
       "ecosystem": "NuGet",
       "name": "MailKit",
-      "version": "5.2.0",
+      "version": "5.2.1",
       "license": "MIT",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/MailKit/5.2.0"
+      "url": "https://www.nuget.org/packages/MailKit/5.2.1"
     },
     {
       "ecosystem": "NuGet",
@@ -615,11 +615,38 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.AI.Abstractions",
-      "version": "10.11.0",
+      "version": "11.1.0",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/Microsoft.Extensions.AI.Abstractions/10.11.0"
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.AI.Abstractions/11.1.0"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.Caching.Abstractions",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Caching.Abstractions/11.0.1"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.Configuration.Abstractions",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Abstractions/11.0.1"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/11.0.1"
     },
     {
       "ecosystem": "NuGet",
@@ -632,12 +659,66 @@
     },
     {
       "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.Diagnostics.Abstractions",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.Abstractions/11.0.1"
+    },
+    {
+      "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore",
       "version": "10.0.16",
       "license": "MIT",
       "component": "Server",
       "direct": true,
       "url": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.16"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.FileProviders.Abstractions",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Abstractions/11.0.1"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.Hosting.Abstractions",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Hosting.Abstractions/11.0.1"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.Logging.Abstractions",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/11.0.1"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.Options",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Options/11.0.1"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Extensions.Primitives",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/Microsoft.Extensions.Primitives/11.0.1"
     },
     {
       "ecosystem": "NuGet",
@@ -714,38 +795,38 @@
     {
       "ecosystem": "NuGet",
       "name": "MimeKit.Core",
-      "version": "5.2.0",
+      "version": "5.2.1",
       "license": "MIT",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/MimeKit.Core/5.2.0"
+      "url": "https://www.nuget.org/packages/MimeKit.Core/5.2.1"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol/2.4.1"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol/2.5.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.AspNetCore",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": true,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.4.1"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol.AspNetCore/2.5.0"
     },
     {
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.Core",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "license": "Apache-2.0",
       "component": "Server",
       "direct": false,
-      "url": "https://www.nuget.org/packages/ModelContextProtocol.Core/2.4.1"
+      "url": "https://www.nuget.org/packages/ModelContextProtocol.Core/2.5.0"
     },
     {
       "ecosystem": "NuGet",
@@ -963,6 +1044,15 @@
       "component": "Server",
       "direct": false,
       "url": "https://www.nuget.org/packages/System.Composition.TypedParts/9.0.0"
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "System.Diagnostics.DiagnosticSource",
+      "version": "11.0.1",
+      "license": "MIT",
+      "component": "Server",
+      "direct": false,
+      "url": "https://www.nuget.org/packages/System.Diagnostics.DiagnosticSource/11.0.1"
     },
     {
       "ecosystem": "NuGet",
