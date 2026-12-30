@@ -63,7 +63,7 @@
     <!-- Not used directly: the OIDC package brings in 10.0.2, which
          CVE-2026-128145 (denial of service) covers. Remove this once it asks
          for 10.0.16 or later itself. -->
-    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
     <PackageReference Include="Otp.NET" Version="1.4.1" />
     <PackageReference Include="Scalar.AspNetCore" Version="3.6.0" />
     <PackageReference Include="SkiaSharp" Version="4.159.0" />
